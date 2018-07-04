@@ -1,29 +1,33 @@
+# Search engines
 
+- [awesome open source intelligence tools list](https://github.com/jivoi/awesome-osint)
+- Google Scholar
+- Editors databases
+- Open databases
 
 # Bibliography managers
 
 ## [JabRef](http://www.jabref.org/) 
 
-JabRef is an open source java-based bibliography manager with Bib(La)TeX support. It's main specificity is that it was buit for BibTex and keeps all the information of your database in `*.bib` files.
+JabRef is an open source java-based bibliography manager with Bib(La)TeX support. Its main specificity is that it was built for bibtex and keeps all the information of your database in `*.bib` files.
 
-It provides a wide variety of sanitizing feature such as: 
+It provides a wide variety of sanitizing features such as: 
 
 - bibtex key generation and check
-
 - journal entries cross check with databases
+- field integrity check (author format, capitalization)
 
-- fields integrity check (author format, capitalization)
+Basically, it won't leave you with a filthy database unless you really want to.
 
-Basically, it wont leave you with a filthy database unless you really want to.
-
-It leaves you with an entire control of your file structure and can, on demand, move and rename them.
-It stores relative path which makes it entirely movable from one machine to another.
+It leaves you the entire control of your file structure and can, on demand, move and rename them.
+Relative paths can be enforced to foster portability.
 
 JabRef integrates [Mr. Dlib](http://mr-dlib.org/) to make literature suggestions based on your meta-data, although is not yet that efficient (unsourced personal opinion).
 
-## [Mendeley]()
+## [Mendeley](https://www.mendeley.com/)
 
-## [Zotero]()
+## [Zotero](https://www.zotero.org/)
 
-## [papis]()
+## [Endnote](https://endnote.com/)
 
+## [papis](https://github.com/papis/papis)
