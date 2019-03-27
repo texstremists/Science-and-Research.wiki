@@ -7,6 +7,12 @@ Editing guidelines:
 
 ---------------
 
+Other useful sources:
+- https://faculty.math.illinois.edu/~west/grammar.html (for mathematical writing)
+- http://www.phrasebank.manchester.ac.uk/ (academic writing)
+
+---------------
+
 ## Abstract
 - the potential of the model is illustrated on ...
 - the great beauty of ... is that ...
